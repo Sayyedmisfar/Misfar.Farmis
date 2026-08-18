@@ -1,0 +1,232 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Happy Birthday Misfar ❤️</title>
+<style>
+*{margin:0;padding:0;box-sizing:border-box}
+body{
+  min-height:100vh;overflow:hidden;font-family:Arial,sans-serif;color:#fff;
+  background:radial-gradient(circle at 20% 20%,#ff7eb3 0%,transparent 30%),
+             radial-gradient(circle at 80% 80%,#a855f7 0%,transparent 30%),
+             linear-gradient(135deg,#180018,#3b092d,#12001f);
+}
+.heart{position:fixed;bottom:-30px;font-size:20px;animation:float 7s linear infinite;opacity:.7;pointer-events:none}
+@keyframes float{0%{transform:translateY(0) rotate(0);opacity:0}20%{opacity:.8}100%{transform:translateY(-110vh) rotate(360deg);opacity:0}}
+.container{min-height:100vh;display:flex;align-items:center;justify-content:center;padding:25px}
+.card{
+  width:min(1000px,95vw);min-height:600px;border-radius:35px;
+  background:rgba(255,255,255,.08);backdrop-filter:blur(18px);
+  border:1px solid rgba(255,255,255,.18);box-shadow:0 30px 80px rgba(0,0,0,.5);
+  display:flex;overflow:hidden
+}
+.left{width:50%;display:flex;flex-direction:column;justify-content:center;align-items:center;padding:40px;text-align:center}
+.cake{font-size:150px;filter:drop-shadow(0 10px 20px rgba(255,100,180,.4));animation:cakeFloat 3s ease-in-out infinite}
+@keyframes cakeFloat{0%,100%{transform:translateY(0)}50%{transform:translateY(-15px)}}
+h1{font-size:42px;margin-top:10px;background:linear-gradient(90deg,#fff,#ff9dcc,#fff);-webkit-background-clip:text;color:transparent}
+.subtitle{margin-top:10px;font-size:17px;color:#ffd6ec}
+.heartButton{
+  margin-top:35px;width:90px;height:90px;border:none;background:#ff3f81;color:#fff;
+  font-size:38px;cursor:pointer;transform:rotate(-45deg);border-radius:20px 0 20px 0;
+  box-shadow:0 0 35px rgba(255,63,129,.7);animation:pulse 1.5s infinite
+}
+.heartButton span{display:block;transform:rotate(45deg)}
+@keyframes pulse{0%,100%{transform:rotate(-45deg) scale(1)}50%{transform:rotate(-45deg) scale(1.12)}}
+.right{width:50%;padding:50px;display:flex;flex-direction:column;justify-content:center}
+.right h2{font-size:32px;margin-bottom:20px}
+.message{color:#ffe4f1;line-height:1.8;font-size:17px}
+.openButton{
+  margin-top:30px;padding:15px 30px;border:none;border-radius:50px;
+  background:linear-gradient(90deg,#ff4081,#c026d3);color:#fff;font-size:16px;
+  font-weight:bold;cursor:pointer;box-shadow:0 10px 30px rgba(255,64,129,.3)
+}
+.overlay{
+  position:fixed;inset:0;background:rgba(0,0,0,.7);backdrop-filter:blur(8px);
+  display:none;align-items:center;justify-content:center;z-index:100;padding:20px
+}
+.popup{
+  width:min(600px,94vw);max-height:88vh;overflow:auto;padding:38px 28px;border-radius:30px;
+  text-align:center;background:linear-gradient(145deg,#43002f,#210021);
+  border:1px solid rgba(255,255,255,.2);box-shadow:0 30px 100px rgba(0,0,0,.7);
+  animation:popupIn .4s ease
+}
+@keyframes popupIn{from{transform:scale(.5);opacity:0}to{transform:scale(1);opacity:1}}
+.popup h2{font-size:28px;margin-bottom:20px;color:#ff9dcc}
+.popup p{line-height:1.8;color:#ffe5f1;font-size:16px}
+.poem{margin:20px 0;padding:18px;border-radius:20px;background:rgba(255,255,255,.07);color:#ffd2e8!important;font-style:italic}
+.close{margin-top:25px;padding:12px 25px;border:none;border-radius:30px;background:#ff4081;color:#fff;cursor:pointer}
+.choiceButtons{margin-top:30px;display:flex;justify-content:center;gap:20px;min-height:55px}
+.yes,.no{padding:13px 35px;border:none;border-radius:30px;font-size:16px;font-weight:bold;cursor:pointer}
+.yes{background:#ff4081;color:#fff}
+.no{background:#555;color:#fff;position:relative;transition:transform .18s ease}
+.celebration{
+  display:none;position:fixed;inset:0;z-index:200;align-items:center;justify-content:center;
+  flex-direction:column;text-align:center;padding:25px;
+  background:radial-gradient(circle,#69004b,#160018)
+}
+.celebration h1{font-size:55px}
+.celebration p{margin-top:15px;font-size:20px;line-height:1.6}
+.balloon{position:absolute;font-size:55px;animation:balloonUp 5s linear forwards}
+@keyframes balloonUp{from{bottom:-100px;opacity:1}to{bottom:110%;opacity:0}}
+.confetti{position:absolute;font-size:28px;animation:confettiFall 4s linear forwards}
+@keyframes confettiFall{0%{top:-30px;opacity:1;transform:rotate(0)}100%{top:110%;opacity:0;transform:rotate(720deg)}}
+@media(max-width:750px){
+  body{overflow-y:auto}.card{flex-direction:column;margin:20px 0}
+  .left,.right{width:100%}.left{padding:35px 20px 20px}.right{padding:25px;text-align:center}
+  .cake{font-size:110px}h1{font-size:32px}.right h2{font-size:26px}
+}
+</style>
+</head>
+<body>
+
+<div class="heart" style="left:10%;animation-delay:0s">❤️</div>
+<div class="heart" style="left:25%;animation-delay:2s">💕</div>
+<div class="heart" style="left:45%;animation-delay:4s">💗</div>
+<div class="heart" style="left:65%;animation-delay:1s">💖</div>
+<div class="heart" style="left:85%;animation-delay:3s">❤️</div>
+
+<div class="container">
+  <div class="card">
+    <div class="left">
+      <div class="cake">🎂</div>
+      <h1>Happy Birthday<br>My Misfar ❤️</h1>
+      <p class="subtitle">A little surprise from your Farmis 💕</p>
+      <button class="heartButton" onclick="lovePopup()" aria-label="Love message"><span>❤️</span></button>
+    </div>
+
+    <div class="right">
+      <h2>For The Most Beautiful Girl ✨</h2>
+      <p class="message">
+        Today is a very special day because the most beautiful girl came into this world. ❤️
+        <br><br>
+        Misfar, this little website is just a tiny way of showing you how special you are to me.
+      </p>
+      <button class="openButton" onclick="foreverPopup()">💌 One More Surprise</button>
+    </div>
+  </div>
+</div>
+
+<div class="overlay" id="loveOverlay">
+  <div class="popup">
+    <h2>❤️ Meri Jaan, Meri Begum ❤️</h2>
+
+    <p>
+      Meri jaan, meri begum, meri sharike-hayat, meri Misbah,
+      <br><br>
+      Main Farhan, tumhara Farhan, jo tumse be-intaha mohabbat karta hai,
+      jiska jeena-marna sab tumse hai. Jisne Allah aur uske Rasool ﷺ ke baad
+      sabse zyada tumse mohabbat ki hai.
+      <br><br>
+      Meri begum, aaj woh mubarak din hai jis din tum iss duniya mein aayi.
+      Allah ne apni makhlooq mein se sabse cute, haseen aur khoobsurat tumhe
+      banaya hai, jiska koi competition nahi hai. Kya tareef karun aapke husn
+      ki meri jaan, Jannat ki hoor bhi tumhare saamne be-noor ho jaye.
+      Mere Rab ne chaand ko tumse noorani kiya hai meri jaan.
+      Chaand ki roshni, suraj ki roshni, doodh ka safedpan, sitaron ki chamak—
+      sab bahut kam hai uske saamne, jab tum ek dafa muskuraate ho meri jaan. ❤️
+    </p>
+
+    <p class="poem">
+      "Tum muskura do toh bahaar aa jaati hai,<br>
+      Tum paas ho toh har kami puri ho jaati hai,<br>
+      Kya zarurat hai mujhe chaand aur sitaron ki,<br>
+      Meri Misbah ki ek muskurahat hi meri poori duniya ban jaati hai." ❤️
+    </p>
+
+    <p>
+      Pata hai maine yehi saal kyun choose kiya? Kyunki is baar mere mehboob
+      ka birthday, uske mehboob ke birthday wale month mein hai. 🥹❤️
+      <br><br>
+      Ik begum, ye tumhare liye hard hai, but wallahi mere paas tumhare
+      alawa koi nahi hai, koi nahi. Maine bas tumse mohabbat ki hai aur
+      tumse hi karta rahunga, maut tak. Mujhe mere Rab ki kasam hai. ❤️
+      <br><br>
+      <strong>Happy Returns of the Day, meri jaan. 🥹❤️</strong>
+      <br>
+      Hamesha Allah tumhe khush rakhe—mere saath bhi aur mere bina bhi. 🤲🏻❤️
+      <br><br>
+      Meri ulti pasli se bani hui meri begum. 😭🤌❤️🫠
+    </p>
+
+    <button class="close" onclick="closePopup('loveOverlay')">
+      ❤️ Close
+    </button>
+  </div>
+</div>
+
+<div class="overlay" id="foreverOverlay">
+  <div class="popup">
+    <h2>💍 One Little Question...</h2>
+    <p style="font-size:20px">Can you stay with me forever? ❤️</p>
+    <div class="choiceButtons">
+      <button class="yes" onclick="sayYes()">YES ❤️</button>
+      <button class="no" id="noButton">NO 😏</button>
+    </div>
+  </div>
+</div>
+
+<div class="celebration" id="celebration">
+  <h1>🎉 Congratulations 🎉</h1>
+  <p><strong>Meri begum, meri jaan, Misfar ❤️</strong></p>
+  <p>
+    Wallahi, Allah tumhara ye click karna qubool kare aur tumhara mera nikah karwa de.
+    <br><strong>Ameen summa Ameen. 🤲🏻❤️</strong>
+  </p>
+  <p>
+    Tum meri dua ho, meri mohabbat ho, meri begum ho. ❤️
+    <br>
+    Aur InshaAllah ek din ye screen nahi, balki haqeeqat mein tum mere saamne hogi. 🥹❤️💍
+  </p>
+  <p>Happy Birthday, Meri Jaan! 🎂💕<br>Thank you for being mine. ❤️</p>
+</div>
+
+<script>
+function lovePopup(){document.getElementById("loveOverlay").style.display="flex"}
+function foreverPopup(){document.getElementById("foreverOverlay").style.display="flex"}
+function closePopup(id){document.getElementById(id).style.display="none"}
+
+const noButton=document.getElementById("noButton");
+function moveNoButton(){
+  const x=Math.random()*240-120;
+  const y=Math.random()*150-75;
+  noButton.style.transform=`translate(${x}px,${y}px)`;
+}
+noButton.addEventListener("mouseenter",moveNoButton);
+noButton.addEventListener("touchstart",(e)=>{e.preventDefault();moveNoButton()});
+noButton.addEventListener("click",(e)=>{e.preventDefault();moveNoButton()});
+
+function sayYes(){
+  document.getElementById("foreverOverlay").style.display="none";
+  document.getElementById("celebration").style.display="flex";
+  createBalloons();
+  createConfetti();
+}
+
+function createBalloons(){
+  ["🎈","🎈","🎈","🎈","🎈","❤️","💕","🎉"].forEach((item,index)=>{
+    const b=document.createElement("div");
+    b.className="balloon"; b.innerHTML=item;
+    b.style.left=Math.random()*100+"%";
+    b.style.animationDelay=(index*.25)+"s";
+    document.body.appendChild(b);
+    setTimeout(()=>b.remove(),6000);
+  });
+}
+
+function createConfetti(){
+  const items=["🎉","✨","💖","💕","❤️","🎊","⭐"];
+  for(let i=0;i<35;i++){
+    const c=document.createElement("div");
+    c.className="confetti";
+    c.innerHTML=items[Math.floor(Math.random()*items.length)];
+    c.style.left=Math.random()*100+"%";
+    c.style.animationDelay=Math.random()*2+"s";
+    c.style.fontSize=(18+Math.random()*20)+"px";
+    document.body.appendChild(c);
+    setTimeout(()=>c.remove(),6000);
+  }
+}
+</script>
+</body>
+</html>
